@@ -1,0 +1,4 @@
+[build]
+  command = "mkdir -p netlify/functions && cp run.mjs netlify/functions/"
+  publish = "."
+  functions = "netlify/functions"
